@@ -56,5 +56,4 @@ For example:
 ping -n 10 192.168.1.100
 The example is not necessarily your server's IP.
 ## screenshots
-Upgrade to Plus and use increased reasoning to debug code, work through systems, and solve math or science problems.
-Try Plus free
+
