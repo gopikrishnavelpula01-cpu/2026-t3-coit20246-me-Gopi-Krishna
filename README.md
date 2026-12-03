@@ -12,4 +12,6 @@
 
     ## Quick Links
   - [Moodle](https://moodle.cqu.edu.au/course/view.php?id=85760)
+  - [Markdown syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+  - 
   
