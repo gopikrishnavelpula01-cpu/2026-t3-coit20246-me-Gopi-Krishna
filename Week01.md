@@ -5,7 +5,8 @@
     3.Cybersecurity: It is defending the networks,devices, cloud data from an unauthorized persons who will easily theft ones personal and bank details easily. There are some common hacks like malware,phishing and software flaws. We can defend these cyberattacks by setting strong passwords, two step verifications.
     4.Cloud computing: Cloud is nothing but a storage container, in this modern era we dont need any hardware storage devices to store our data. We can easily store huge data in a cloud databases and networking by using network. There are two types in cloud computing one is public which can access by everyone and the second one is private only one can access the data.
     The following is screenshot of knowledge test:
-    <img width="1328" height="621" alt="week1-task5-score png" src="https://github.com/user-attachments/assets/234ee383-3207-4576-a976-b8276254c0c4" />
+    <img width="1328" height="621" alt="week1-task5-score png" src="https://github.com/user-attachments/assets/1f600b80-c944-4276-98a9-d05b6afe2fec" />
+
 
 
 
