@@ -11,6 +11,8 @@
   -available memory: 1,950 mb
   -virtual memory: 1,558 mb
   ## screenshot
+  <img width="993" height="563" alt="week2-task2-systeminfo" src="https://github.com/user-attachments/assets/dc763fe7-5829-4a34-9859-bf04eabc612c" />
+
   ## Task03
   - Virtual box: it is free to download which is developed by the oracle. It allows users to install and run different operating systems, like Linux and Windows
   - OpenWRT Linux: it is an open-source Linux operating system mainly designed for routers and networking devices
